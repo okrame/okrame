@@ -33,7 +33,7 @@
     <!-- Stats Section -->
     <text x="50" y="50" class="console ascii-art">
         <tspan x="50" y="67">$ okrame github-stats</tspan>
-        <tspan x="50" y="119.5"><tspan class="cyan">account-age:</tspan> <tspan class="white">1662 days</tspan></tspan>
+        <tspan x="50" y="119.5"><tspan class="cyan">account-age:</tspan> <tspan class="white">1669 days</tspan></tspan>
         <tspan x="50" y="154.5"><tspan class="cyan">repos:</tspan> <tspan class="white">50</tspan></tspan>
         <tspan x="50" y="189.5"><tspan class="cyan">commits:</tspan> <tspan class="white">2085</tspan></tspan>
         <tspan x="50" y="224.5"><tspan class="cyan">lines:</tspan> <tspan class="white">1489150 (<tspan class="green">1813545++</tspan>, <tspan class="red">324395--</tspan>)</tspan></tspan>
@@ -45,45 +45,45 @@
     <g transform="translate(50, 279.5)">
         <svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
   <!-- Pie Chart Wedges -->
-  <path d="M 150 150 L 150 0 A 150 150 0 0 1 290.32693827445166 202.99387129204885 Z" fill="#3776AB" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 290.32693827445166 202.99387129204885 A 150 150 0 0 1 102.19037441386865 292.176790304585 Z" fill="#B7410E" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 102.19037441386865 292.176790304585 A 150 150 0 0 1 2.3661977481575036 123.46209441828799 Z" fill="#3178C6" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 2.3661977481575036 123.46209441828799 A 150 150 0 0 1 40.191240861981754 47.81371708214115 Z" fill="#363636" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 40.191240861981754 47.81371708214115 A 150 150 0 0 1 83.01739073033936 15.786252360542534 Z" fill="#F7DF1E" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 83.01739073033936 15.786252360542534 A 150 150 0 0 1 93.61599157485257 11.000562612962682 Z" fill="#9B5DE5" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 93.61599157485257 11.000562612962682 A 150 150 0 0 1 104.34938910432803 7.115355181699272 Z" fill="#58A6FF" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 104.34938910432803 7.115355181699272 A 150 150 0 0 1 115.05028960813618 4.1284203707766665 Z" fill="#FEE440" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 115.05028960813618 4.1284203707766665 A 150 150 0 0 1 124.88428912204827 2.1176106931757204 Z" fill="#00BBF9" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 124.88428912204827 2.1176106931757204 A 150 150 0 0 1 149.99999999999997 0 Z" fill="#808080" stroke="#333" stroke-width="0.5" />
-  <text x="236.37143491909114" y="90.29258647356087" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">31%</text>
-  <text x="194.9760842932826" y="244.87967032849312" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">24%</text>
-  <text x="59.63302148240092" y="203.46783326075393" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">23%</text>
-  <text x="56.08556925291445" y="103.04172386627812" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">9%</text>
-  <text x="87.1158530399415" y="65.91323492305247" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-weight="bold" font-family="monospace">6%</text>
+  <path d="M 150 150 L 150 0 A 150 150 0 0 1 291.07163415593203 200.97836832005186 Z" fill="#3776AB" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 291.07163415593203 200.97836832005186 A 150 150 0 0 1 97.01714640364871 290.3310985661682 Z" fill="#B7410E" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 97.01714640364871 290.3310985661682 A 150 150 0 0 1 2.795525616759079 121.17565748271498 Z" fill="#3178C6" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 2.795525616759079 121.17565748271498 A 150 150 0 0 1 40.8033355868196 47.15988875426446 Z" fill="#363636" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 40.8033355868196 47.15988875426446 A 150 150 0 0 1 83.01713650408148 15.786379238591621 Z" fill="#F7DF1E" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 83.01713650408148 15.786379238591621 A 150 150 0 0 1 93.50011679243445 11.047622555310511 Z" fill="#9B5DE5" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 93.50011679243445 11.047622555310511 A 150 150 0 0 1 104.26612775343011 7.141983321430558 Z" fill="#F15BB5" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 104.26612775343011 7.141983321430558 A 150 150 0 0 1 115.0767055903234 4.122093833318786 Z" fill="#58A6FF" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 115.0767055903234 4.122093833318786 A 150 150 0 0 1 125.17443824926964 2.0686257626169606 Z" fill="#00BBF9" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 125.17443824926964 2.0686257626169606 A 150 150 0 0 1 149.99999999999997 0 Z" fill="#808080" stroke="#333" stroke-width="0.5" />
+  <text x="235.94157920216446" y="89.67550278503687" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">31%</text>
+  <text x="193.91564753827927" y="245.37513250996625" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">25%</text>
+  <text x="58.27026181418077" y="201.09457047829113" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">22%</text>
+  <text x="56.59531567111188" y="102.03579516534478" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">9%</text>
+  <text x="87.36708863292105" y="65.72593273323261" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-weight="bold" font-family="monospace">6%</text>
 </svg>
     </g>
 
     <!-- Legend -->
     <g transform="translate(400, 299.5)">
         <rect x="0" y="0" width="20" height="20" fill="#3776AB" stroke="#333" stroke-width="1" />
-        <text x="30" y="16" class="white">Python          30.7%</text>
+        <text x="30" y="16" class="white">Python          30.5%</text>
         <rect x="0" y="35" width="20" height="20" fill="#B7410E" stroke="#333" stroke-width="1" />
-        <text x="30" y="51" class="white">Rust            24.4%</text>
+        <text x="30" y="51" class="white">Rust            25.2%</text>
         <rect x="0" y="70" width="20" height="20" fill="#3178C6" stroke="#333" stroke-width="1" />
-        <text x="30" y="86" class="white">TypeScript      22.7%</text>
+        <text x="30" y="86" class="white">TypeScript      22.3%</text>
         <rect x="0" y="105" width="20" height="20" fill="#363636" stroke="#333" stroke-width="1" />
-        <text x="30" y="121" class="white">Solidity        9.1%</text>
+        <text x="30" y="121" class="white">Solidity        8.9%</text>
         <rect x="0" y="140" width="20" height="20" fill="#F7DF1E" stroke="#333" stroke-width="1" />
-        <text x="30" y="156" class="white">JavaScript      5.7%</text>
+        <text x="30" y="156" class="white">JavaScript      5.6%</text>
         <rect x="0" y="175" width="20" height="20" fill="#9B5DE5" stroke="#333" stroke-width="1" />
         <text x="30" y="191" class="white">TeX             1.2%</text>
-        <rect x="0" y="210" width="20" height="20" fill="#58A6FF" stroke="#333" stroke-width="1" />
-        <text x="30" y="226" class="white">Circom          1.2%</text>
-        <rect x="0" y="245" width="20" height="20" fill="#FEE440" stroke="#333" stroke-width="1" />
-        <text x="30" y="261" class="white">Lean            1.2%</text>
+        <rect x="0" y="210" width="20" height="20" fill="#F15BB5" stroke="#333" stroke-width="1" />
+        <text x="30" y="226" class="white">Lean            1.2%</text>
+        <rect x="0" y="245" width="20" height="20" fill="#58A6FF" stroke="#333" stroke-width="1" />
+        <text x="30" y="261" class="white">Circom          1.2%</text>
         <rect x="0" y="280" width="20" height="20" fill="#00BBF9" stroke="#333" stroke-width="1" />
         <text x="30" y="296" class="white">Cuda            1.1%</text>
         <rect x="0" y="315" width="20" height="20" fill="#808080" stroke="#333" stroke-width="1" />
-        <text x="30" y="331" class="white">Others          2.7%</text>
+        <text x="30" y="331" class="white">Others          2.6%</text>
     </g>
 </svg>
