@@ -33,10 +33,10 @@
     <!-- Stats Section -->
     <text x="50" y="50" class="console ascii-art">
         <tspan x="50" y="67">$ okrame github-stats</tspan>
-        <tspan x="50" y="119.5"><tspan class="cyan">account-age:</tspan> <tspan class="white">1683 days</tspan></tspan>
-        <tspan x="50" y="154.5"><tspan class="cyan">repos:</tspan> <tspan class="white">50</tspan></tspan>
-        <tspan x="50" y="189.5"><tspan class="cyan">commits:</tspan> <tspan class="white">2085</tspan></tspan>
-        <tspan x="50" y="224.5"><tspan class="cyan">lines:</tspan> <tspan class="white">1489150 (<tspan class="green">1813545++</tspan>, <tspan class="red">324395--</tspan>)</tspan></tspan>
+        <tspan x="50" y="119.5"><tspan class="cyan">account-age:</tspan> <tspan class="white">1690 days</tspan></tspan>
+        <tspan x="50" y="154.5"><tspan class="cyan">repos:</tspan> <tspan class="white">51</tspan></tspan>
+        <tspan x="50" y="189.5"><tspan class="cyan">commits:</tspan> <tspan class="white">2104</tspan></tspan>
+        <tspan x="50" y="224.5"><tspan class="cyan">lines:</tspan> <tspan class="white">1532986 (<tspan class="green">1872533++</tspan>, <tspan class="red">339547--</tspan>)</tspan></tspan>
         <tspan x="50" y="259.5"><tspan class="cyan">languages:</tspan></tspan>
 
     </text>
@@ -45,44 +45,44 @@
     <g transform="translate(50, 279.5)">
         <svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
   <!-- Pie Chart Wedges -->
-  <path d="M 150 150 L 150 0 A 150 150 0 0 1 292.3367537247315 197.33126386549512 Z" fill="#3776AB" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 292.3367537247315 197.33126386549512 A 150 150 0 0 1 87.90583702463847 286.54418671034387 Z" fill="#B7410E" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 87.90583702463847 286.54418671034387 A 150 150 0 0 1 3.6557468097827552 117.08557218790543 Z" fill="#3178C6" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 3.6557468097827552 117.08557218790543 A 150 150 0 0 1 41.91280567267971 45.994430810421974 Z" fill="#363636" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 41.91280567267971 45.994430810421974 A 150 150 0 0 1 83.01667975547157 15.786607192057971 Z" fill="#F7DF1E" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 83.01667975547157 15.786607192057971 A 150 150 0 0 1 94.02267816322029 10.83628547648783 Z" fill="#9B5DE5" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 94.02267816322029 10.83628547648783 A 150 150 0 0 1 104.63891894945952 7.023175563568003 Z" fill="#F15BB5" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 104.63891894945952 7.023175563568003 A 150 150 0 0 1 115.12416807699023 4.110739436797559 Z" fill="#58A6FF" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 115.12416807699023 4.110739436797559 A 150 150 0 0 1 125.69596664608254 1.982048511906271 Z" fill="#00BBF9" stroke="#333" stroke-width="0.5" />
-  <path d="M 150 150 L 125.69596664608254 1.982048511906271 A 150 150 0 0 1 150.0000000000001 0 Z" fill="#808080" stroke="#333" stroke-width="0.5" />
-  <text x="235.1582288863322" y="88.57463021728681" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">30%</text>
-  <text x="191.99681921473038" y="246.23547773999593" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">27%</text>
-  <text x="55.979031951584176" y="196.74459933766437" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">22%</text>
-  <text x="57.53816623137253" y="100.24249507719765" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">9%</text>
-  <text x="87.81986478122026" y="65.3913078686695" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-weight="bold" font-family="monospace">5%</text>
+  <path d="M 150 150 L 150 0 A 150 150 0 0 1 292.9807719613428 195.34863668665787 Z" fill="#3776AB" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 292.9807719613428 195.34863668665787 A 150 150 0 0 1 84.47809902121685 284.93287402307317 Z" fill="#B7410E" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 84.47809902121685 284.93287402307317 A 150 150 0 0 1 3.8725691505621285 116.1359489525728 Z" fill="#3178C6" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 3.8725691505621285 116.1359489525728 A 150 150 0 0 1 41.71609178385617 46.19925230790608 Z" fill="#363636" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 41.71609178385617 46.19925230790608 A 150 150 0 0 1 82.059369933732 16.268661914274844 Z" fill="#F7DF1E" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 82.059369933732 16.268661914274844 A 150 150 0 0 1 93.27262550409509 11.140340693197146 Z" fill="#9B5DE5" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 93.27262550409509 11.140340693197146 A 150 150 0 0 1 104.86058651413187 6.95303795553076 Z" fill="#F15BB5" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 104.86058651413187 6.95303795553076 A 150 150 0 0 1 115.45200897839368 4.032756015703967 Z" fill="#FEE440" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 115.45200897839368 4.032756015703967 A 150 150 0 0 1 125.96016416702415 1.9389102663242852 Z" fill="#58A6FF" stroke="#333" stroke-width="0.5" />
+  <path d="M 150 150 L 125.96016416702415 1.9389102663242852 A 150 150 0 0 1 149.99999999999997 0 Z" fill="#808080" stroke="#333" stroke-width="0.5" />
+  <text x="234.7293479157882" y="87.98437614789864" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">30%</text>
+  <text x="191.4498311630747" y="246.47233539493385" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">27%</text>
+  <text x="55.24895465942292" y="195.2464297692968" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">21%</text>
+  <text x="57.652865797676" y="100.02994091840633" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-weight="bold" font-family="monospace">9%</text>
+  <text x="87.43812106054781" y="65.67318751686787" text-anchor="middle" dominant-baseline="middle" fill="#000000" font-weight="bold" font-family="monospace">5%</text>
 </svg>
     </g>
 
     <!-- Legend -->
     <g transform="translate(400, 299.5)">
         <rect x="0" y="0" width="20" height="20" fill="#3776AB" stroke="#333" stroke-width="1" />
-        <text x="30" y="16" class="white">Python          30.1%</text>
+        <text x="30" y="16" class="white">Python          29.9%</text>
         <rect x="0" y="35" width="20" height="20" fill="#B7410E" stroke="#333" stroke-width="1" />
-        <text x="30" y="51" class="white">Rust            26.7%</text>
+        <text x="30" y="51" class="white">Rust            27.3%</text>
         <rect x="0" y="70" width="20" height="20" fill="#3178C6" stroke="#333" stroke-width="1" />
-        <text x="30" y="86" class="white">TypeScript      21.7%</text>
+        <text x="30" y="86" class="white">TypeScript      21.4%</text>
         <rect x="0" y="105" width="20" height="20" fill="#363636" stroke="#333" stroke-width="1" />
-        <text x="30" y="121" class="white">Solidity        8.7%</text>
+        <text x="30" y="121" class="white">Solidity        8.5%</text>
         <rect x="0" y="140" width="20" height="20" fill="#F7DF1E" stroke="#333" stroke-width="1" />
         <text x="30" y="156" class="white">JavaScript      5.4%</text>
         <rect x="0" y="175" width="20" height="20" fill="#9B5DE5" stroke="#333" stroke-width="1" />
         <text x="30" y="191" class="white">Lean            1.3%</text>
         <rect x="0" y="210" width="20" height="20" fill="#F15BB5" stroke="#333" stroke-width="1" />
-        <text x="30" y="226" class="white">TeX             1.2%</text>
-        <rect x="0" y="245" width="20" height="20" fill="#58A6FF" stroke="#333" stroke-width="1" />
-        <text x="30" y="261" class="white">Circom          1.2%</text>
-        <rect x="0" y="280" width="20" height="20" fill="#00BBF9" stroke="#333" stroke-width="1" />
-        <text x="30" y="296" class="white">Cuda            1.1%</text>
+        <text x="30" y="226" class="white">TeX             1.3%</text>
+        <rect x="0" y="245" width="20" height="20" fill="#FEE440" stroke="#333" stroke-width="1" />
+        <text x="30" y="261" class="white">Cuda            1.2%</text>
+        <rect x="0" y="280" width="20" height="20" fill="#58A6FF" stroke="#333" stroke-width="1" />
+        <text x="30" y="296" class="white">Circom          1.1%</text>
         <rect x="0" y="315" width="20" height="20" fill="#808080" stroke="#333" stroke-width="1" />
         <text x="30" y="331" class="white">Others          2.6%</text>
     </g>
