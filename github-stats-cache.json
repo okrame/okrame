@@ -379,7 +379,7 @@
 			"additions": 4517,
 			"deletions": 1069,
 			"commits": 7,
-			"totalCommits": 74,
+			"totalCommits": 75,
 			"languages": {
 				"TypeScript": 26662
 			}
@@ -546,39 +546,40 @@
 			}
 		},
 		"b5972f0dddcf1a565fd818370418c4bf7892e0ad07473d9d5d93d09350591784": {
-			"additions": 95251,
-			"deletions": 18475,
-			"commits": 42,
-			"totalCommits": 42,
+			"additions": 102777,
+			"deletions": 20343,
+			"commits": 44,
+			"totalCommits": 44,
 			"languages": {
-				"TeX": 1924588
+				"TeX": 2088490,
+				"BibTeX Style": 58730
 			}
 		}
 	},
 	"languages": {
-		"MATLAB": 1604790,
-		"Python": 314160629,
-		"Haskell": 6653260,
-		"C": 1059740,
-		"Solidity": 88404415,
-		"TypeScript": 222557018,
-		"CSS": 3490957,
-		"Shell": 3089074,
-		"Dockerfile": 181959,
-		"Cairo": 637340,
-		"JavaScript": 55442693,
-		"Circom": 11771980,
-		"Makefile": 65208,
-		"SuperCollider": 695640,
-		"Ruby": 274670,
-		"C++": 240909,
-		"Rust": 302931612,
-		"PowerShell": 1198560,
-		"PLSQL": 3523740,
-		"TeX": 16763046,
-		"BibTeX Style": 3887840,
-		"Lean": 14479181,
-		"Cuda": 12837021,
-		"Vue": 141253
+		"MATLAB": 1633968,
+		"Python": 322156222,
+		"Haskell": 6798152,
+		"C": 1079008,
+		"Solidity": 90012296,
+		"TypeScript": 226943318,
+		"CSS": 3559788,
+		"Shell": 3196090,
+		"Dockerfile": 185537,
+		"Cairo": 648928,
+		"JavaScript": 56452163,
+		"Circom": 11986016,
+		"Makefile": 66514,
+		"SuperCollider": 708288,
+		"Ruby": 279664,
+		"C++": 249214,
+		"Rust": 318191406,
+		"PowerShell": 1220352,
+		"PLSQL": 3587808,
+		"TeX": 19135749,
+		"BibTeX Style": 4034930,
+		"Lean": 15191140,
+		"Cuda": 13439577,
+		"Vue": 149562
 	}
 }
